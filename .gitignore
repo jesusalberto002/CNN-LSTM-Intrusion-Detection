@@ -1,0 +1,7 @@
+train/
+CICIoMT2024/
+*.zip
+*.tar.xz
+*.keras
+*.tflite
+logdir/
